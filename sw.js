@@ -1,5 +1,5 @@
 // Keeps the whole game on the device. Change the number when index.html changes.
-const C='zerohour-19',F=['./','index.html','manifest.webmanifest','icon-180.png','icon-192.png','icon-512.png'];
+const C='zerohour-20',F=['./','index.html','manifest.webmanifest','icon-180.png','icon-192.png','icon-512.png'];
 // Another app on the same site may clear caches, so a missing file is fetched and stored again.
 const fill=()=>caches.open(C).then(c=>c.addAll(F));
 self.addEventListener('install',e=>e.waitUntil(fill().then(()=>self.skipWaiting())));
